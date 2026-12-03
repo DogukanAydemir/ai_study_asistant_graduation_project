@@ -1,0 +1,8 @@
+streamlit==1.57.0
+pymupdf==2.1
+google-genai==2.3.0
+pydantic==2.13.3
+tiktoken==0.14.0
+python-dotenv==1.2.2
+rouge-score==0.1.2
+pytest==9.1.1
